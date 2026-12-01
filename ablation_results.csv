@@ -1,0 +1,8 @@
+variant,change,parse,recall@5,kept,rejected,accuracy,points_2_4,points_1_4,chunks
+B0,"naive baseline (get_text, RecursiveCharacterTextSplitter, BM25 top-5, no parsing, never abstain)",0.0,0.3478,1.0,0.0,0.4583,14.17,29.17,228
+V1,+ table_to_text and structure-aware chunking,0.0,0.2391,1.0,0.0,0.4,13.0,28.0,865
+V2,+ metadata filtering from parse_query,1.0,0.6739,1.0,0.3571,0.75,40.09,55.09,865
+V3,"+ domain tokeniser (stemming, number / FY normalisation, synonyms)",1.0,1.0,1.0,0.3571,1.0,53.57,68.57,865
+V4,+ contextual chunk headers,1.0,1.0,1.0,0.3571,0.9833,53.24,68.24,865
+V5,+ per-company retrieval for comparison questions,1.0,1.0,1.0,0.3571,0.9917,53.4,68.4,865
+V6,"+ abstention (unknown company, out-of-range year, metric absent) = submitted code",1.0,1.0,1.0,1.0,1.0,60.0,75.0,865
